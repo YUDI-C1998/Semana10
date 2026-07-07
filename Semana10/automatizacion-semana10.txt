@@ -1,0 +1,7 @@
+Evento: Nuevo reporte registrado.
+
+Acción: Enviar un mensaje a Telegram.
+
+Mensaje: "Nuevo reporte recibido. Revisar sistema."
+
+No debe enviarse información personal como nombres completos, documentos de identidad, direcciones, teléfonos, contraseñas o datos sensibles.

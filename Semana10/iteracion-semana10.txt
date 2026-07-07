@@ -1,0 +1,7 @@
+Las dos primeras tareas que realizaría serían registrar una incidencia y recibir una alerta en Telegram, porque permiten iniciar el proceso de reporte y seguimiento.
+
+Una tarea está terminada cuando:
+
+1. Funciona correctamente.
+2. Fue probada.
+3. Quedó registrada en Git.
